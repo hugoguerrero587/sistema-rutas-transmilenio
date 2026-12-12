@@ -1,0 +1,181 @@
+﻿origen,destino,distancia_km,numero_paradas,transbordos,tiempo_estimado_min,categoria
+Museo del Oro,Tercer Milenio,0.6,1,0,6,Rápida
+Flores,Calle 45,4.1,11,1,25,Intermedia
+Las Aguas,Marly,9.0,13,0,32,Larga
+Avenida Jimenez,San Diego,4.5,7,0,17,Intermedia
+Calle 57,Avenida Jimenez,7.7,11,2,37,Larga
+Museo del Oro,Calle 63,5.2,8,0,21,Intermedia
+Las Aguas,Marly,0.9,2,1,9,Rápida
+Flores,Calle 45,4.9,14,2,34,Larga
+Las Aguas,Universidades,6.5,12,0,26,Intermedia
+Avenida 39,Tercer Milenio,1.5,2,1,13,Rápida
+Calle 72,Avenida Jimenez,7.6,13,1,32,Larga
+Avenida Jimenez,Universidades,1.8,3,0,9,Rápida
+San Diego,Calle 26,5.3,14,1,29,Intermedia
+Avenida 39,Profamilia,1.4,3,1,12,Rápida
+Flores,Las Aguas,1.6,3,1,13,Rápida
+Profamilia,Avenida Jimenez,6.4,13,2,35,Larga
+Marly,Avenida Jimenez,2.3,5,1,17,Intermedia
+Profamilia,Avenida 39,1.2,2,1,13,Rápida
+Profamilia,Avenida 39,1.6,3,1,11,Rápida
+Calle 63,Avenida Jimenez,2.8,5,1,17,Intermedia
+Calle 45,Marly,2.0,3,1,15,Rápida
+Tercer Milenio,Avenida Jimenez,4.7,11,0,23,Intermedia
+Museo del Oro,Profamilia,0.5,1,0,4,Rápida
+Calle 72,Flores,0.9,2,2,17,Intermedia
+Calle 57,Avenida 39,9.1,15,0,34,Larga
+Tercer Milenio,Flores,2.0,3,0,7,Rápida
+Calle 26,Avenida Jimenez,5.0,14,1,29,Intermedia
+Profamilia,Las Aguas,1.5,3,1,13,Rápida
+Avenida Jimenez,Calle 72,2.6,5,1,15,Rápida
+Profamilia,Tercer Milenio,1.5,2,1,11,Rápida
+Tercer Milenio,Profamilia,4.7,11,0,22,Intermedia
+Museo del Oro,Calle 63,8.6,15,0,31,Larga
+Avenida Jimenez,Profamilia,2.1,4,0,11,Rápida
+San Diego,Universidades,3.2,7,0,14,Rápida
+Museo del Oro,Calle 63,3.3,9,1,21,Intermedia
+Avenida Jimenez,Flores,3.9,11,1,25,Intermedia
+Las Aguas,Flores,3.3,7,0,14,Rápida
+Calle 57,Universidades,8.7,18,0,37,Larga
+Universidades,San Diego,6.7,17,1,34,Larga
+Calle 63,Museo del Oro,3.7,8,0,17,Intermedia
+Avenida Jimenez,Universidades,7.6,11,1,31,Larga
+Tercer Milenio,Calle 63,3.3,7,2,25,Intermedia
+Avenida Jimenez,Calle 57,8.5,17,2,43,Larga
+Marly,Calle 57,4.4,6,0,15,Rápida
+Profamilia,Avenida 39,1.3,2,0,6,Rápida
+Tercer Milenio,Flores,7.8,16,0,33,Larga
+Profamilia,Museo del Oro,12.1,18,1,48,Larga
+Avenida Jimenez,Calle 63,7.6,14,0,30,Intermedia
+Las Aguas,Avenida Jimenez,0.5,1,0,4,Rápida
+San Diego,Calle 26,2.6,4,2,22,Intermedia
+Marly,Profamilia,11.5,18,0,42,Larga
+Avenida Jimenez,Profamilia,9.6,13,1,38,Larga
+Calle 72,Museo del Oro,4.5,7,1,22,Intermedia
+Calle 72,Marly,7.3,10,1,32,Larga
+Museo del Oro,Marly,4.9,11,0,22,Intermedia
+Museo del Oro,Avenida Jimenez,1.9,3,0,8,Rápida
+Calle 72,Avenida Jimenez,10.7,15,1,41,Larga
+Universidades,Calle 57,8.9,15,1,39,Larga
+Universidades,Profamilia,2.8,4,0,11,Rápida
+Tercer Milenio,Museo del Oro,2.7,6,1,17,Intermedia
+Flores,Avenida Jimenez,10.9,16,2,50,Larga
+Avenida Jimenez,Marly,0.6,1,0,4,Rápida
+Avenida Jimenez,Calle 45,7.6,14,1,36,Larga
+Calle 63,Profamilia,5.0,8,0,18,Intermedia
+Avenida Jimenez,Profamilia,1.6,3,1,13,Rápida
+Calle 72,Avenida 39,3.7,5,0,15,Rápida
+San Diego,Calle 63,7.9,12,0,30,Intermedia
+Universidades,Calle 72,9.5,14,0,36,Larga
+Calle 26,Universidades,1.4,3,1,13,Rápida
+Calle 57,San Diego,2.7,5,0,12,Rápida
+Calle 26,Museo del Oro,3.3,8,0,18,Intermedia
+Flores,Calle 45,8.5,15,2,42,Larga
+San Diego,Avenida Jimenez,11.7,18,1,48,Larga
+Tercer Milenio,Avenida Jimenez,0.5,1,0,5,Rápida
+Profamilia,Calle 26,3.7,9,2,27,Intermedia
+Tercer Milenio,Marly,10.8,16,0,37,Larga
+Las Aguas,Tercer Milenio,6.6,13,1,30,Intermedia
+Flores,Marly,6.3,10,1,29,Intermedia
+Avenida Jimenez,Calle 26,7.2,11,0,28,Intermedia
+San Diego,Universidades,5.7,9,1,25,Intermedia
+Universidades,Calle 26,6.9,15,0,28,Intermedia
+Calle 26,Tercer Milenio,8.8,14,0,34,Larga
+Marly,Calle 72,4.0,9,0,16,Intermedia
+Avenida Jimenez,San Diego,0.9,2,0,7,Rápida
+Universidades,Tercer Milenio,2.6,4,0,10,Rápida
+Museo del Oro,Profamilia,2.2,3,0,10,Rápida
+Avenida Jimenez,San Diego,2.9,4,1,17,Intermedia
+Avenida Jimenez,Flores,11.8,18,1,49,Larga
+Calle 57,Universidades,6.3,12,0,24,Intermedia
+Avenida Jimenez,Avenida 39,8.8,14,1,39,Larga
+Avenida Jimenez,Tercer Milenio,6.4,16,2,39,Larga
+Avenida Jimenez,Calle 45,2.8,6,0,13,Rápida
+Tercer Milenio,Profamilia,2.2,3,0,8,Rápida
+Calle 72,Las Aguas,6.0,11,0,23,Intermedia
+Tercer Milenio,Profamilia,2.6,5,0,11,Rápida
+Avenida Jimenez,Avenida Jimenez,2.1,4,1,15,Rápida
+Avenida 39,Universidades,0.7,1,1,11,Rápida
+Avenida Jimenez,Profamilia,5.9,9,0,23,Intermedia
+Flores,Calle 63,4.6,13,0,24,Intermedia
+Avenida Jimenez,Calle 57,8.7,15,1,37,Larga
+Calle 63,Tercer Milenio,2.2,5,1,17,Intermedia
+Calle 63,Tercer Milenio,0.5,1,1,9,Rápida
+Calle 63,Avenida 39,9.2,15,0,34,Larga
+Universidades,Calle 72,2.7,6,0,12,Rápida
+Las Aguas,Avenida Jimenez,7.9,11,2,36,Larga
+Profamilia,Calle 63,6.3,15,0,27,Intermedia
+Avenida Jimenez,Calle 57,0.9,2,0,7,Rápida
+Marly,Avenida Jimenez,7.5,17,1,38,Larga
+Profamilia,Calle 57,3.7,8,1,20,Intermedia
+Calle 72,Avenida 39,4.3,10,1,25,Intermedia
+Profamilia,Calle 26,7.2,14,1,32,Larga
+Calle 26,Calle 72,6.5,17,0,30,Intermedia
+Calle 57,Profamilia,11.6,17,0,43,Larga
+Tercer Milenio,Marly,8.6,15,0,35,Larga
+Flores,Profamilia,7.0,16,1,35,Larga
+San Diego,Avenida Jimenez,5.9,12,2,35,Larga
+Avenida 39,Universidades,6.3,16,0,28,Intermedia
+Flores,Calle 63,3.4,5,2,22,Intermedia
+Avenida Jimenez,Calle 45,2.6,5,1,19,Intermedia
+Museo del Oro,Tercer Milenio,7.2,16,2,39,Larga
+Calle 63,San Diego,2.0,4,0,9,Rápida
+Calle 45,Calle 72,6.0,13,2,37,Larga
+Avenida Jimenez,Las Aguas,6.1,9,0,24,Intermedia
+Marly,Calle 45,1.6,3,1,13,Rápida
+Calle 63,Avenida Jimenez,4.0,8,0,19,Intermedia
+San Diego,Marly,9.5,18,0,36,Larga
+Profamilia,Marly,4.0,6,1,20,Intermedia
+Calle 72,Tercer Milenio,5.9,8,1,27,Intermedia
+Marly,Calle 72,8.3,13,1,34,Larga
+Las Aguas,Profamilia,7.0,12,1,30,Intermedia
+Universidades,Avenida 39,5.2,9,0,19,Intermedia
+Museo del Oro,San Diego,5.8,16,0,28,Intermedia
+Avenida Jimenez,Tercer Milenio,3.9,6,0,14,Rápida
+Avenida Jimenez,Tercer Milenio,0.6,1,2,13,Rápida
+Universidades,Marly,3.3,5,0,15,Rápida
+Calle 72,Calle 26,6.5,10,1,31,Larga
+Avenida Jimenez,Calle 57,7.4,10,1,33,Larga
+Flores,Calle 57,5.6,11,0,25,Intermedia
+Profamilia,Las Aguas,3.6,5,0,13,Rápida
+Calle 57,Avenida 39,0.6,1,1,10,Rápida
+Museo del Oro,Tercer Milenio,9.9,18,0,36,Larga
+Tercer Milenio,Flores,1.4,2,0,5,Rápida
+Calle 57,Universidades,3.6,6,0,15,Rápida
+Profamilia,Flores,1.8,5,0,12,Rápida
+Flores,Avenida Jimenez,1.4,3,0,9,Rápida
+Tercer Milenio,Profamilia,6.6,18,0,31,Larga
+Marly,Universidades,0.5,1,0,5,Rápida
+Las Aguas,Profamilia,3.5,8,1,21,Intermedia
+Profamilia,Tercer Milenio,3.3,9,0,15,Rápida
+Museo del Oro,Calle 26,5.5,8,0,22,Intermedia
+Las Aguas,Tercer Milenio,6.0,17,1,33,Larga
+Universidades,Las Aguas,8.1,14,1,36,Larga
+Flores,Avenida Jimenez,5.2,12,0,21,Intermedia
+Marly,Flores,7.8,18,0,35,Larga
+Profamilia,San Diego,0.7,1,1,9,Rápida
+Museo del Oro,Tercer Milenio,3.3,6,0,15,Rápida
+Avenida 39,San Diego,1.8,5,0,12,Rápida
+San Diego,Calle 63,7.0,16,0,32,Larga
+Avenida 39,Flores,0.8,2,0,6,Rápida
+Flores,Universidades,12.3,18,2,55,Larga
+Museo del Oro,Las Aguas,8.8,13,2,40,Larga
+Calle 57,Las Aguas,8.0,17,0,33,Larga
+Calle 63,Las Aguas,5.1,14,0,23,Intermedia
+Avenida 39,Tercer Milenio,5.9,10,1,27,Intermedia
+Universidades,Profamilia,9.0,18,0,37,Larga
+Las Aguas,Avenida Jimenez,2.1,4,0,9,Rápida
+Las Aguas,Marly,1.6,3,0,8,Rápida
+Flores,Calle 26,9.4,18,0,37,Larga
+Marly,Las Aguas,3.8,7,0,15,Rápida
+San Diego,Marly,7.4,16,1,37,Larga
+Calle 63,San Diego,6.8,14,0,26,Intermedia
+Universidades,Avenida Jimenez,7.9,15,0,31,Larga
+Tercer Milenio,Flores,1.5,3,0,8,Rápida
+Calle 63,Tercer Milenio,8.6,16,1,39,Larga
+Museo del Oro,Calle 57,4.3,11,0,20,Intermedia
+Profamilia,Calle 26,8.2,13,1,34,Larga
+Museo del Oro,Las Aguas,11.9,18,0,44,Larga
+Universidades,Marly,8.1,16,2,42,Larga
+Calle 57,Calle 45,4.1,6,2,28,Intermedia
+Avenida Jimenez,Flores,6.9,10,1,29,Intermedia
